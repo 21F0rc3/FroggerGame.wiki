@@ -12,9 +12,10 @@ Esta pasta pode ser encontrada em: FroggerGame\FroggerGame\src\edu\ufp\inf\sd\rm
 
 ## setenv.bat
 
-**Nota.:** O que estiver a italico são comentários do que tens de colocar naquele sitio no ficheiro.
+**Nota.:** O que estiver entre * * são comentários do que tens de colocar naquele sitio no ficheiro.
 
-`@REM ************************************************************************************
+```
+@REM ************************************************************************************
 @REM Description: run Pingclient
 @REM Author: Rui Moreira
 @REM Date: 20/02/2019
@@ -28,10 +29,10 @@ Esta pasta pode ser encontrada em: FroggerGame\FroggerGame\src\edu\ufp\inf\sd\rm
 
 @REM ======================== CHANGE BELOW ACCORDING YOUR PROJECT and PC SETTINGS ========================
 @REM ==== PC STUFF ====
-@Set USERNAME=_Nome do teu utilizador do PC_
+@Set USERNAME= *Nome do teu utilizador do PC*
 
-@Set WORKDRIVE=_Disco onde está o repositorio no teu PC. C ou D, por exemplo._
-@Set JDK=%WORKDRIVE%:_Local onde esta o JDK. Por exemplo, \\.jdks\\corretto-1.8.0_322_
+@Set WORKDRIVE= *Disco onde está o repositorio no teu PC. C ou D, por exemplo.*
+@Set JDK=%WORKDRIVE%:*Local onde esta o JDK. Por exemplo, \\.jdks\\corretto-1.8.0_322*
 @REM These vars will be used to check the output folder (whereto classes are generated)
 @SET NETBEANS=NetBeans
 @SET INTELLIJ=IntelliJ
@@ -126,8 +127,8 @@ IF "%CURRENT_IDE%"=="%INTELLIJ%" (
 @Set CLIENT_SECURITY_POLICY=file:///%JAVAPROJ%\\%JAVAPROJ_SRC%\\%JAVASECURITYPATH%\\clientAllPermition.policy
 @Set SETUP_SECURITY_POLICY=file:///%JAVAPROJ%\\%JAVAPROJ_SRC%\\%JAVASECURITYPATH%\\setup.policy
 @Set RMID_SECURITY_POLICY=file:///%JAVAPROJ%\\%JAVAPROJ_SRC%\\%JAVASECURITYPATH%\\rmid.policy
-@Set GROUP_SECURITY_POLICY=file:///%JAVAPROJ%\\%JAVAPROJ_SRC%\\%JAVASECURITYPATH%\\group.policy`
-
+@Set GROUP_SECURITY_POLICY=file:///%JAVAPROJ%\\%JAVAPROJ_SRC%\\%JAVASECURITYPATH%\\group.policy
+```
 
 # Build Project
 
